@@ -1,0 +1,13 @@
+[project]
+name = "football-scraper-mcp"
+version = "0.1.0"
+description = "MCP server for football-scraper-api - provides football match data, odds, and standings"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.6.0",
+]
+
+[project.scripts]
+football-scraper-mcp = "src.server:main"
